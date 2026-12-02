@@ -68,7 +68,7 @@ let fotoActual = 0;
 
 let fotos = [
     "recursos/fotos/auto.jpg",
-    "recursos/fotos/",
+    "recursos/fotos/escuela.jpg",
     "recursos/fotos/parada.jpg"
 ];
 
