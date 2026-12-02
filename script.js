@@ -67,9 +67,9 @@ document.addEventListener("DOMContentLoaded", () => {
 let fotoActual = 0;
 
 let fotos = [
+    "recursos/fotos/auto.jpg",
     "recursos/fotos/",
-    "recursos/fotos/",
-    "recursos/fotos/"
+    "recursos/fotos/parada.jpg"
 ];
 
 function cambiarFoto(direccion) {
