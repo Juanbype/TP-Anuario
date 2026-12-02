@@ -51,7 +51,13 @@ body {
     box-shadow: 0 0 10px rgba(0,0,0,0.2);
     margin-bottom: 10px;
   }
-  
+  .galeria-etapa{
+    text-align: center;
+  }
+  .galeria-etapa img{
+    width: 500px;
+    height: 500px;
+  }
   /* --- HISTORIA --- */
   .historia {
     display: flex;
