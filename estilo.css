@@ -100,7 +100,7 @@ body {
   /* --- BOTÓN VOLVER --- */
   .volver {
     display: inline-block;
-    background-color:  #1976d2;
+    background-color:  greenyellow;
     color: white;
     padding: 10px 20px;
     border-radius: 10px;
@@ -175,7 +175,7 @@ body {
   }
   
   .acordeon-contenido {
-    background: #f1f1f1;
+    background: lightskyblue;
     border-radius: 0 0 10px 10px;
     margin-bottom: 10px;
     padding: 0 15px;
@@ -225,7 +225,7 @@ body {
 }
 
 .tab-btn.active {
-  background-color: #333; /* Cambia este color por el principal de tu anuario */
+  background-color: gold; /* Cambia este color por el principal de tu anuario */
   color: #fff;
 }
 
