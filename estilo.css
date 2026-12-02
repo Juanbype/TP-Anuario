@@ -4,7 +4,7 @@
 body {
     margin: 0;
     font-family: "Delius", system-ui;
-    background: linear-gradient(to bottom right,rgb(166, 144, 231),teal);
+    background: linear-gradient(to bottom,lightskyblue,lightgreen);
     color: #333;
   }
   
@@ -71,7 +71,10 @@ body {
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
   }
-  
+  .galeria-etapa img{
+    width:400px;
+    height:400px;
+  }
   /* --- LISTADO --- */
   .intereses {
     margin-bottom: 40px;
