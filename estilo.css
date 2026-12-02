@@ -103,7 +103,10 @@ body {
     width: 100%;
     max-width: 400px;
   }
-  
+  .carrusel img{
+    width: 400px;
+    height: 400px;
+  }
   /* --- BOTÓN VOLVER --- */
   .volver {
     display: inline-block;
