@@ -61,3 +61,27 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById(nombreEtapa).classList.add('active');
     evento.currentTarget.classList.add('active');
   }
+
+
+// CARRUSEL DE FOTOS
+let fotoActual = 0;
+
+let fotos = [
+    "recursos/fotos/",
+    "recursos/fotos/",
+    "recursos/fotos/"
+];
+
+function cambiarFoto(direccion) {
+    fotoActual = fotoActual + direccion;
+
+    if (fotoActual >= fotos.length) {
+        fotoActual = 0;
+    }
+
+    if (fotoActual < 0) {
+        fotoActual = fotos.length - 1;
+    }
+
+    document.getElementById("fotoCarrusel").src = fotos[fotoActual];
+}
